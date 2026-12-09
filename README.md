@@ -1,4 +1,4 @@
-# ADNet
+# GCDNet
 
 ## Project Link
 
@@ -20,7 +20,7 @@ Pretrained model weights with denoisy have been uploaded to the `model_weights` 
 
 ## Dataset Description
 
-### ADNet Dataset
+### GCDNet Dataset
 
 - Dataset Scale: 20,590 images
 
